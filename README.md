@@ -1,8 +1,8 @@
-# Introduction to Scientific Programming (ITSP) 2026
+# Introduction to Scientific Programming (ITSP) 2027
 
 [![CC BY-SA 4.0][cc-by-sa-shield]][cc-by-sa]
 
-Materials for the *Introduction to Scientific Programming* course (LV 0940.197), **WS 2025/2026**, offered via the Molecular Medicine PhD programme, Medical University of Graz.
+Materials for the *Introduction to Scientific Programming* course (LV 0940.197), **WS 2026/2027**, offered via the Molecular Medicine PhD programme, Medical University of Graz.
 
 - Python content can be found in the Python directory, by clicking [here](Python/).
 - R content can be found in the R directory, by clicking [here](R/).
