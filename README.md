@@ -4,6 +4,20 @@
 
 Materials for the *Introduction to Scientific Programming* course (LV 0940.197), **WS 2026/2027**, offered via the Molecular Medicine PhD programme, Medical University of Graz.
 
+## Dates
+
+| Day   | Date                       | Topic  |
+|-------|----------------------------|--------|
+| Day 1 | Monday, 18 January 2027    | Python |
+| Day 2 | Tuesday, 19 January 2027   | Python |
+| Day 3 | Wednesday, 20 January 2027 | R      |
+| Day 4 | Thursday, 21 January 2027  | R      |
+| Day 5 | Friday, 22 January 2027    | Linux  |
+
+**Location**: [SR 68 (MC2.Q.01.040)](https://online.medunigraz.at/mug_online/ee/ui/ca2/app/desktop/#/pl/ui/$ctx/ris.einzelRaum?raumKey=21669&$ctx=design=ca2;lang=;profile=)
+
+## Content
+
 - Python content can be found in the Python directory, by clicking [here](Python/).
 - R content can be found in the R directory, by clicking [here](R/).
 
