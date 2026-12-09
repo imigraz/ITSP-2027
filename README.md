@@ -18,13 +18,11 @@ Materials for the *Introduction to Scientific Programming* course (LV 0940.197),
 
 ## Content
 
-- Python content can be found in the Python directory, by clicking [here](Python/).
-- R content can be found in the R directory, by clicking [here](R/).
-
-For questions, contact:
-
-- Python content: [Marcus Bloice](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=2122D9C7B06ADB48&pPersonenGruppe=3)
-- R content: [Gudrun Pregartner](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=D0AF4320570A0676&pPersonenGruppe=3) / [Sereina Herzog](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=8BB9331376A5A83B&pPersonenGruppe=3)
+| Topic  | Course Materials | Contact for Questions |
+|--------|------------------|-----------------------|
+| Python | [Python directory](https://github.com/imigraz/ITSP-2027/blob/master/Python) | [Marcus Bloice](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=2122D9C7B06ADB48&pPersonenGruppe=3) |
+| R      | [R directory](https://github.com/imigraz/ITSP-2027/blob/master/R) | [Sereina Herzog](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=8BB9331376A5A83B&pPersonenGruppe=3) |
+| Linux  | TBA                | [Pedro A. Sánchez-Murcia](https://online.medunigraz.at/mug_online/visitenkarte.show_vcard?pPersonenId=3E6B27B50256D15D&pPersonenGruppe=3) |
 
 ## License
 
